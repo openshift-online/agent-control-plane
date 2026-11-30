@@ -46,7 +46,7 @@ dev = [
   "pytest-cov==7.1.0",
   "ruff==0.15.20",
   "black==26.5.1",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [tool.pytest.ini_options]
